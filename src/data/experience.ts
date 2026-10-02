@@ -20,25 +20,49 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
-    period: '2024 — Present',
+    period: '2026 — Present',
+    company: 'SIGNAL IDUNA',
+    role: 'AI Engineer',
+    description: [
+      {
+        text: 'AI Engineer in Input Management, focused on intelligent document processing with Google Document AI.',
+      },
+    ],
+    tags: ['Google Document AI', 'Google Cloud', 'Document Processing'],
+  },
+  {
+    period: '2024 — 2026',
     company: 'Kühne + Nagel',
     role: 'Senior Data Scientist',
     description: [
       {
-        text: 'Develop K.AI — company-wide conversational AI platform enabling ~8,000 employees to chat with and discover data across the company; de facto platform, ML, and backend engineer across the full stack.',
+        text: 'Developed K.AI — company-wide conversational AI platform enabling ~8,000 employees to chat with and discover data across the company; de facto platform, ML, and backend engineer across the full stack.',
         detail: [
           '3,000–4,000 queries/day in production.',
-          'Started from an AWS blueprint/accelerator, then extensively rebuilt and extended.',
+          'Started from an AWS blueprint/accelerator, then extensively rebuilt and extended; backend predominantly Python (FastAPI).',
         ],
       },
       {
-        text: 'Served as the technical anchor for K.AI as the team scaled 5→20: shaped the roadmap, broke down epics, and onboarded new engineers across two squads.',
+        text: 'Owned the platform\'s technical architecture: defined standards, roadmaps, and quality/acceptance criteria; decided on production readiness of core components and presented to management.',
+        detail: [
+          'Documented key technology and architecture decisions with evaluated alternatives and rationale.',
+          'Co-shaped the platform-wide API-first strategy; built programmatic access for other developer teams.',
+          'End-to-end ownership of migrating core services to a service-oriented, container-based architecture.',
+        ],
+      },
+      {
+        text: 'Technical anchor as the team scaled 5→20 across two squads; temporarily led a team of up to 10 — prioritisation and cross-team coordination.',
+        detail: [
+          'Broke down epics, planned work in Kanban, onboarded new engineers; code reviews and knowledge transfer.',
+          'Central point of contact for generative AI across the multi-site AI teams.',
+        ],
       },
       {
         text: 'Led evolution from retrieval-only RAG (Phase 1) to a full agentic system (Phase 2): LangGraph orchestration, LiteLLM abstraction, MCP with OAuth.',
         detail: [
           'Phase 1: RAG over internal knowledge bases; AppSync/GraphQL API, Cognito + SSO auth, CDK-deployed.',
           'Phase 2: stateful LangGraph orchestration — RAG is one tool the agent can invoke, not the default path.',
+          'Bidirectional, interactive conversation flow for steering and controlling AI agents (human-in-the-loop).',
           'MCP with OAuth: built and consumed MCP servers; enabled internal K+N developer teams to expose their own services to K.AI — turning the platform into a company-wide extensible agent.',
         ],
       },
@@ -52,23 +76,25 @@ export const experience: Experience[] = [
         ],
       },
       {
-        text: 'Built production evaluation framework and workspace analytics dashboard.',
+        text: 'Built the quality and operations foundation: evaluation framework, CI/CD, observability, and workspace analytics.',
         detail: [
           'Self-built RAGAS-inspired framework: LLM-as-a-judge, curated domain datasets, regression gates — not built on top of the RAGAS library.',
-          'Monitoring for adoption, search gaps, and content health; used to define launch criteria and guide iteration.',
+          'Operations: CI/CD with automated tests, container-based dev/deploy workflows, logging and observability; incident analysis and resolution.',
+          'Product monitoring for adoption, search gaps, and content health; used to define launch criteria and guide iteration.',
           'Workspace dashboard: team leads track usage patterns, knowledge gaps, and content quality per workspace.',
         ],
       },
       {
-        text: 'Implemented real-time streaming, resumable state, and data privacy compliance.',
+        text: 'Implemented real-time streaming, resumable state, access control, and data privacy compliance.',
         detail: [
           'WebSocket-based streaming protocol for real-time response UX.',
-          'ElastiCache/Valkey for resumable LangGraph and WebSocket state; RDS (PostgreSQL) for durable conversation persistence.',
-          'PII pipeline in ELT warehouse offload: conversations and sensitive data older than 90 days automatically deleted.',
+          'ElastiCache/Valkey for resumable LangGraph and WebSocket state; RDS (PostgreSQL) for durable conversation persistence, with schema design and versioned migrations.',
+          'Authentication, authorisation, and role-based access control.',
+          'PII pipeline in ELT warehouse offload: conversations and sensitive data older than 90 days automatically anonymised or deleted.',
         ],
       },
     ],
-    tags: ['Agentic AI', 'RAG', 'LangGraph', 'LiteLLM', 'MCP', 'Hybrid Search', 'Reranking', 'AWS Bedrock', 'Google Vertex AI', 'OpenSearch', 'Cohere', 'AWS CDK', 'EKS', 'AppSync', 'Cognito', 'ElastiCache', 'PostgreSQL', 'RAGAS', 'LLM-as-judge', 'WebSocket', 'Python'],
+    tags: ['Agentic AI', 'RAG', 'LangGraph', 'LiteLLM', 'MCP', 'Hybrid Search', 'Reranking', 'AWS Bedrock', 'Google Vertex AI', 'OpenSearch', 'Cohere', 'AWS CDK', 'EKS', 'Kubernetes', 'AppSync', 'Cognito', 'ElastiCache', 'PostgreSQL', 'RAGAS', 'LLM-as-judge', 'WebSocket', 'Python', 'FastAPI', 'Docker', 'CI/CD'],
   },
   {
     period: '2022 — 2024',
@@ -83,9 +109,9 @@ export const experience: Experience[] = [
         ],
       },
       {
-        text: 'Achieved 92% cost reduction and 98% precision vs. prior manual workflow. Recognised with the CDQ Good Practice Award 2025.',
+        text: 'Achieved 92% cost reduction and 98% precision vs. prior manual workflow — key contribution to the solution recognised with the CDQ Good Practice Award 2025.',
         detail: [
-          'Azure OpenAI PTUs for throughput; iterative prompt engineering for reliable structured outputs.',
+          'Planned and ran the first bulk run over the entire business partner base, incl. capacity planning and dedicated Azure OpenAI PTUs; iterative prompt engineering for reliable structured outputs.',
           'Created ground-truth labels; requirements engineering with cross-functional stakeholders.',
           'Delivered as an internal data product consumed across K+N; award came after Andre moved to the next project.',
         ],

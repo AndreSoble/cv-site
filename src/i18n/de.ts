@@ -3,23 +3,44 @@
 
 export const deExperience: { description: { text: string; detail?: string[] }[] }[] = [
   {
+    // SIGNAL IDUNA AI Engineer
+    description: [
+      {
+        text: 'AI Engineer im Input Management mit Schwerpunkt auf intelligenter Dokumentenverarbeitung mit Google Document AI.',
+      },
+    ],
+  },
+  {
     // K+N Senior Data Scientist
     description: [
       {
         text: 'K.AI — unternehmensweite Konversationsplattform, die ~8.000 Mitarbeitenden ermöglicht, mit Unternehmensdaten zu chatten und Wissen im Unternehmen zu finden; de facto Platform-, ML- und Backend-Engineer über den gesamten Stack.',
         detail: [
           '3.000–4.000 Anfragen/Tag in Produktion.',
-          'Gestartet auf Basis eines AWS-Blueprints, dann umfassend neu gebaut und erweitert.',
+          'Gestartet auf Basis eines AWS-Blueprints, dann umfassend neu gebaut und erweitert; Backend überwiegend in Python (FastAPI).',
         ],
       },
       {
-        text: 'Technischer Anker von K.AI beim Wachstum des Teams von 5 auf ~20: Roadmap mitgestaltet, Epics aufgebrochen und neue Engineers in zwei Squads eingearbeitet.',
+        text: 'Verantwortung für die technische Architektur der Plattform: Definition von Standards, Roadmaps sowie Qualitäts- und Abnahmekriterien; Entscheidung über die Produktionsreife zentraler Komponenten und Präsentation gegenüber dem Management.',
+        detail: [
+          'Strukturierte Dokumentation zentraler Technologie- und Architekturentscheidungen inklusive Abwägung von Alternativen.',
+          'Mitgestaltung der plattformweiten API-First-Strategie; programmatischer Zugang zur Plattform für andere Entwicklerteams.',
+          'End-to-End-Verantwortung für die Migration zentraler Dienste auf eine serviceorientierte, containerbasierte Architektur.',
+        ],
+      },
+      {
+        text: 'Technischer Anker beim Wachstum des Teams von 5 auf ~20 in zwei Squads; temporäre fachliche Führung eines Teams von bis zu zehn Mitarbeitenden — Priorisierung und teamübergreifende Koordination.',
+        detail: [
+          'Zerlegung von Epics, Planung nach Kanban, Einarbeitung neuer Engineers; Code Reviews und Wissenstransfer.',
+          'Zentraler Ansprechpartner für generative KI in den standortübergreifenden KI-Teams.',
+        ],
       },
       {
         text: 'Weiterentwicklung von reinem RAG (Phase 1) zu einem agentischen System (Phase 2): LangGraph-Orchestrierung, LiteLLM-Abstraktion, MCP mit OAuth.',
         detail: [
           'Phase 1: RAG über interne Wissensdatenbanken; AppSync/GraphQL-API, Cognito + SSO, CDK-Deployment.',
           'Phase 2: Stateful LangGraph-Orchestrierung — RAG ist ein Werkzeug, das der Agent aufrufen kann, nicht der Standardpfad.',
+          'Bidirektionale, interaktive Gesprächsführung zur Steuerung und Kontrolle von KI-Agenten (Human-in-the-Loop).',
           'MCP mit OAuth: eigene MCP-Server gebaut und externe konsumiert; interne K+N-Entwicklerteams befähigt, ihre eigenen Services für K.AI bereitzustellen — die Plattform wird so zum erweiterbaren unternehmensweiten Agenten.',
         ],
       },
@@ -33,19 +54,21 @@ export const deExperience: { description: { text: string; detail?: string[] }[] 
         ],
       },
       {
-        text: 'Selbstentwickeltes Evaluierungsframework und Workspace-Analytics-Dashboard.',
+        text: 'Aufbau der Qualitäts- und Betriebsgrundlagen: Evaluierungsframework, CI/CD, Observability und Workspace-Analytics.',
         detail: [
           'Von RAGAS inspiriert, aber eigenentwickelt: LLM-as-a-judge, kuratierte Datensätze, Regressionsgates — nicht auf der RAGAS-Bibliothek aufgebaut.',
-          'Monitoring für Adoption, Wissenslücken und Content-Qualität; genutzt zur Definition von Launch-Kriterien.',
+          'Betrieb: CI/CD mit automatisierten Tests, containerbasierte Entwicklungs- und Deployment-Prozesse, Logging und Observability; Analyse und Behebung technischer Störungen.',
+          'Produkt-Monitoring für Adoption, Wissenslücken und Content-Qualität; genutzt zur Definition von Launch-Kriterien.',
           'Workspace-Dashboard: Team Leads verfolgen Nutzungsmuster, Wissenslücken und Content-Qualität pro Workspace.',
         ],
       },
       {
-        text: 'Echtzeit-Streaming, fortsetzbares State-Management und Datenschutz-Compliance implementiert.',
+        text: 'Echtzeit-Streaming, fortsetzbares State-Management, Zugriffssteuerung und Datenschutz-Compliance implementiert.',
         detail: [
           'WebSocket-basiertes Streaming-Protokoll für Echtzeit-UX.',
-          'ElastiCache/Valkey für fortsetzbares LangGraph- und WebSocket-State; RDS (PostgreSQL) für dauerhafte Gesprächspersistenz.',
-          'PII-Pipeline im ELT-Offload: Gesprächs- und sensible Daten älter als 90 Tage werden automatisch gelöscht.',
+          'ElastiCache/Valkey für fortsetzbares LangGraph- und WebSocket-State; RDS (PostgreSQL) für dauerhafte Gesprächspersistenz inklusive Datenbankdesign und versionierter Migrationen.',
+          'Authentifizierung, Autorisierung und rollenbasierte Berechtigungsmodelle.',
+          'PII-Pipeline im ELT-Offload: Gesprächs- und sensible Daten älter als 90 Tage werden automatisch anonymisiert bzw. gelöscht.',
         ],
       },
     ],
@@ -61,9 +84,9 @@ export const deExperience: { description: { text: string; detail?: string[] }[] 
         ],
       },
       {
-        text: '92% Kostenreduktion und 98% Precision gegenüber dem manuellen Prozess. Projekt mit dem CDQ Good Practice Award 2025 ausgezeichnet.',
+        text: '92% Kostenreduktion und 98% Precision gegenüber dem manuellen Prozess — wesentlicher Beitrag zur mit dem CDQ Good Practice Award 2025 ausgezeichneten Lösung.',
         detail: [
-          'Azure OpenAI PTUs für höheren Durchsatz; iteratives Prompt Engineering für zuverlässige Structured Outputs.',
+          'Erstmalige Massenverarbeitung des gesamten Geschäftspartnerbestands inklusive Kapazitätsplanung und dedizierter Azure OpenAI PTUs; iteratives Prompt Engineering für zuverlässige Structured Outputs.',
           'Ground-Truth-Labels erstellt; Requirements-Engineering mit bereichsübergreifenden Stakeholdern.',
           'Als internes Datenprodukt geliefert, das K+N-weit genutzt wird; Auszeichnung nach Andres Wechsel zum nächsten Projekt.',
         ],
