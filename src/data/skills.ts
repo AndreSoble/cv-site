@@ -23,7 +23,7 @@ export const skills: SkillGroup[] = [
       'LangChain', 'LangGraph', 'LiteLLM',
       'MCP (Model Context Protocol)', 'OAuth for MCP',
       'Tool / Function Calling', 'Prompt Engineering',
-      'Context Management', 'Multi-Agent Patterns',
+      'Context Management', 'Multi-Agent Patterns', 'Google Antigravity',
       'WebSocket', 'SSE (Server-Sent Events)',
     ],
   },
@@ -46,6 +46,7 @@ export const skills: SkillGroup[] = [
       'AWS SQS', 'AWS RDS', 'AWS ElastiCache / Valkey',
       'Kubernetes', 'Docker', 'OVH', 'PostgreSQL', 'MongoDB', 'Snowflake',
       'GitHub Actions',
+      'Google Cloud (GCP)', 'Google Document AI', 'Cloud Storage', 'Cloud Workstations', 'Vertex AI',
     ],
   },
   {

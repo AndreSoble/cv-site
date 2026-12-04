@@ -6,7 +6,15 @@ export const deExperience: { description: { text: string; detail?: string[] }[] 
     // SIGNAL IDUNA AI Engineer
     description: [
       {
-        text: 'AI Engineer im Input Management mit Schwerpunkt auf intelligenter Dokumentenverarbeitung mit Google Document AI.',
+        text: 'Weiterentwicklung des zentralen Input-Management-Systems, über das sämtliche Eingänge an SIGNAL IDUNA laufen: Überführung unstrukturierter Dokumente in strukturierte Daten sowie Einführung von AI in diesem Kontext.',
+        detail: [
+          'Intelligente Dokumentenverarbeitung mit Google Document AI als zentraler Bestandteil der täglichen Arbeit.',
+          'Google-Cloud-Stack: Document AI, Cloud Storage Buckets, Cloud Workstations.',
+          'Das Input-Management-Team verarbeitet jedes eingehende Dokument und jede eingehende Nachricht für das gesamte Unternehmen.',
+        ],
+      },
+      {
+        text: 'Vorantreiben moderner AI-Technologien: Google Antigravity für agentische Entwicklung im Arbeitsalltag sowie Vertex AI (Gemini) für Entscheidungsschritte direkt im Input-Prozess.',
       },
     ],
   },
