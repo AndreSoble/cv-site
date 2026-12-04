@@ -14,7 +14,7 @@ export const deExperience: { description: { text: string; detail?: string[] }[] 
         ],
       },
       {
-        text: 'Vorantreiben moderner AI-Technologien: Google Antigravity für agentische Entwicklung im Arbeitsalltag sowie Vertex AI (Gemini) für Entscheidungsschritte direkt im Input-Prozess.',
+        text: 'Vorantreiben moderner AI-Technologien: Google Antigravity für agentische Entwicklung im Arbeitsalltag sowie Vertex AI für Entscheidungsschritte direkt im Input-Prozess.',
       },
     ],
   },

@@ -33,7 +33,7 @@ export const experience: Experience[] = [
         ],
       },
       {
-        text: 'Pushing adoption of modern AI tooling: Google Antigravity for agentic development in daily work, and Vertex AI (Gemini) for decision steps inside the input process itself.',
+        text: 'Pushing adoption of modern AI tooling: Google Antigravity for agentic development in daily work, and Vertex AI for decision steps inside the input process itself.',
       },
     ],
     tags: ['Input Management', 'Google Document AI', 'Vertex AI', 'Google Antigravity', 'Google Cloud (GCP)', 'Cloud Storage', 'Cloud Workstations', 'Document Processing'],
