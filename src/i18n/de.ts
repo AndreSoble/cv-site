@@ -6,7 +6,7 @@ export const deExperience: { description: { text: string; detail?: string[] }[] 
     // SIGNAL IDUNA AI Engineer
     description: [
       {
-        text: 'Weiterentwicklung des zentralen Input-Management-Systems, über das sämtliche Eingänge an SIGNAL IDUNA laufen: Überführung unstrukturierter Dokumente in strukturierte Daten sowie Einführung von AI in diesem Kontext.',
+        text: 'Weiterentwicklung des zentralen Input-Management-Systems, über das sämtliche Eingänge an SIGNAL IDUNA laufen (~250.000 Dokumente pro Woche): Klassifikation und Extraktion zur Überführung unstrukturierter Dokumente in strukturierte Daten sowie Einführung von AI in diesem Kontext.',
         detail: [
           'Intelligente Dokumentenverarbeitung mit Google Document AI als zentraler Bestandteil der täglichen Arbeit.',
           'Google-Cloud-Stack: Document AI, Cloud Storage Buckets, Cloud Workstations.',

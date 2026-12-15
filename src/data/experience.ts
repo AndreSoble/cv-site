@@ -25,7 +25,7 @@ export const experience: Experience[] = [
     role: 'AI Engineer',
     description: [
       {
-        text: 'Evolving the central input management system that all incoming input to SIGNAL IDUNA flows through, turning unstructured documents into structured data, and introducing AI into it.',
+        text: 'Evolving the central input management system that all incoming input to SIGNAL IDUNA flows through (~250K documents/week): document classification and extraction that turn unstructured documents into structured data, and introducing AI into it.',
         detail: [
           'Intelligent document processing with Google Document AI as a core part of daily work.',
           'Google Cloud stack: Document AI, Cloud Storage buckets, Cloud Workstations.',
@@ -36,7 +36,7 @@ export const experience: Experience[] = [
         text: 'Pushing adoption of modern AI tooling: Google Antigravity for agentic development in daily work, and Vertex AI for decision steps inside the input process itself.',
       },
     ],
-    tags: ['Input Management', 'Google Document AI', 'Vertex AI', 'Google Antigravity', 'Google Cloud (GCP)', 'Cloud Storage', 'Cloud Workstations', 'Document Processing'],
+    tags: ['Input Management', 'Document Classification', 'Information Extraction', 'Google Document AI', 'Vertex AI', 'Google Antigravity', 'Google Cloud (GCP)', 'Cloud Storage', 'Cloud Workstations', 'Document Processing'],
   },
   {
     period: '2024 — 2026',
